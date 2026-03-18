@@ -1,0 +1,54 @@
+{"version": "0.2.0",
+  "configurations": [
+    {
+		"name": "Pygame Layered",
+		"type": "debugpy",
+		"request": "launch",
+		"program": "main.py",
+		"console": "integratedTerminal",
+		"justMyCode": true,
+		"args": ["-i", "./resources/drowning_high_five.png", "-b", "-bk", "5", "-bt", "bilateral", "-re", "pygame", "-rm", "nns", "-s", "50"],
+		"purpose": ["debug-in-terminal"]
+	},
+    {
+		"name": "Pygame NNS",
+		"type": "debugpy",
+		"request": "launch",
+		"program": "main.py",
+		"console": "integratedTerminal",
+		"justMyCode": true,
+		"args": ["-i", "./resources/drowning_high_five.png", "-b", "-bk", "5", "-bt", "bilateral", "-re", "pygame", "-rm", "linear", "-s", "50", "-tl", "edges"],
+		"purpose": ["debug-in-terminal"]
+	},
+    {
+		"name": "Pygame TEST",
+		"type": "debugpy",
+		"request": "launch",
+		"program": "main.py",
+		"console": "integratedTerminal",
+		"justMyCode": true,
+		"args": ["-i", "./resources/test.png", "-b", "-bk", "5", "-bt", "bilateral", "-re", "pygame", "-rm", "nns", "-s", "50", "-tl", "edges"],
+		"purpose": ["debug-in-terminal"]
+	},
+	{
+		"name": "Pygame Layered LION",
+		"type": "debugpy",
+		"request": "launch",
+		"program": "main.py",
+		"console": "integratedTerminal",
+		"justMyCode": true,
+		"args": ["-i", "./resources/lion.jpg", "-b", "-bk", "5", "-bt", "bilateral", "-re", "pygame", "-rm", "nns", "-s", "250"],
+		"purpose": ["debug-in-terminal"]
+	},
+	{
+		"name": "Pygame Layered SMALL LION",
+		"type": "debugpy",
+		"request": "launch",
+		"program": "main.py",
+		"console": "integratedTerminal",
+		"justMyCode": true,
+		"args": ["-i", "./resources/lion.jpg"],
+		"purpose": ["debug-in-terminal"]
+	}
+  ]
+}

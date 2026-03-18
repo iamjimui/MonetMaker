@@ -1,0 +1,3 @@
+{
+	"pylint.args": ["--extension-pkg-whitelist=cv2 --ignored-modules=cv2"]
+}
